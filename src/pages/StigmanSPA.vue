@@ -19,7 +19,8 @@ import StigManage from '../features/STIGManage/components/STIGManage.vue'
 import UserGroupManage from '../features/UserGroupManage/components/UserGroupManage.vue'
 import UserManage from '../features/UserManage/components/UserManage.vue'
 
-const selectedData = ref({})
+import { useNavTreeStore } from '../features/NavTree/stores/navTreeStore.js'
+const { selectedData } = useNavTreeStore()
 const navOpen = ref(true)
 const peekMode = ref(false)
 
